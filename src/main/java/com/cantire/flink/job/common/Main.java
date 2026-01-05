@@ -1,5 +1,8 @@
 package com.cantire.flink.job.common;
 
+import java.util.ArrayList;
+import java.util.List;
+
 /**
  * @author YevhenVoroniuk
  */
@@ -9,12 +12,19 @@ public class Main {
   public static void main(String[] args) {
     //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
     // to see how IntelliJ IDEA suggests fixing it.
-    System.out.printf("Hello and welcome!");
+    SAY_HELLO();
+  }
 
-    for (int i = 1; i <= 5; i++) {
-      //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-      // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-      System.out.println("i = " + i);
-    }
+  public static void SAY_HELLO() {
+    int k = 5;
+    System.out.println("Hello");
+  }
+
+  private static int min(int a, int b) {
+    return a < b ? a : b;
+  }
+
+  private static int max(int v1, int v2, int v3, int v4, int v5, int v6) {
+    return v1;
   }
 }
