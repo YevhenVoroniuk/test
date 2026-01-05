@@ -1,5 +1,8 @@
 package com.cantire.flink.job.common;
 
+import java.util.ArrayList;
+import java.util.List;
+
 /**
  * @author YevhenVoroniuk
  */
@@ -13,6 +16,15 @@ public class Main {
   }
 
   public static void SAY_HELLO() {
+    int k = 5;
     System.out.println("Hello");
+  }
+
+  private static int min(int a, int b) {
+    return a < b ? a : b;
+  }
+
+  private static int max(int v1, int v2, int v3, int v4, int v5, int v6) {
+    return v1;
   }
 }
